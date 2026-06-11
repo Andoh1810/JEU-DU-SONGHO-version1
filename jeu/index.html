@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Jeu de Songoh</title>
+</head>
+
+<body>
+    <img class="arrieplan" src="./images/planche.avif" alt="bg">
+    <header>
+        <h1 class="logo">SONGO-ANDOH</h1>
+        <nav>
+            <p class="p">Jeu du songho version1</p>
+            <a href="../accueil.html">Accueil</a>
+        </nav>
+    </header>
+
+    <div class="body">
+
+        <div id="jeu">
+            <br>
+            <h1>Songoh</h1>
+            <p class="sous-titre">Jeu de stratégie — v1.0</p>
+
+            <br>
+            <div id="infos">
+                <div class="score-nord">
+                    <div class="score-label">Nord</div>
+                    <div class="score-val" id="score-nord">0</div>
+                </div>
+                <span id="joueur-actuel">Tour · Joueur Sud</span>
+                <div class="score-sud">
+                    <div class="score-label">Sud</div>
+                    <div class="score-val" id="score-sud">0</div>
+                </div>
+            </div>
+
+            <br><br>
+            <div id="plateau">
+                <p class="label-rangee" id="label-nord">— Joueur Nord —</p>
+                <div class="rangee" id="rangee-nord">
+                    <div class="case" data-ligne="0" data-colonne="0">5</div>
+                    <div class="case" data-ligne="0" data-colonne="1">5</div>
+                    <div class="case" data-ligne="0" data-colonne="2">5</div>
+                    <div class="case" data-ligne="0" data-colonne="3">5</div>
+                    <div class="case" data-ligne="0" data-colonne="4">5</div>
+                    <div class="case" data-ligne="0" data-colonne="5">5</div>
+                    <div class="case" data-ligne="0" data-colonne="6">5</div>
+                </div>
+                <div class="separateur"></div>
+                <div class="rangee" id="rangee-sud">
+                    <div class="case" data-ligne="1" data-colonne="0">5</div>
+                    <div class="case" data-ligne="1" data-colonne="1">5</div>
+                    <div class="case" data-ligne="1" data-colonne="2">5</div>
+                    <div class="case" data-ligne="1" data-colonne="3">5</div>
+                    <div class="case" data-ligne="1" data-colonne="4">5</div>
+                    <div class="case" data-ligne="1" data-colonne="5">5</div>
+                    <div class="case" data-ligne="1" data-colonne="6">5</div>
+                </div>
+                <p class="label-rangee" id="label-sud">— Joueur Sud —</p>
+            </div>
+        </div>
+    </div>
+
+    <p class="info">Ce jeu a été créé pour le compte du TP INF222</p>
+    <script src="script.js"></script>
+</body>
+
+</html>
