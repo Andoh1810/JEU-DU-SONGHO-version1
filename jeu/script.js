@@ -1,11 +1,11 @@
-const plateau = [[5, 5, 5, 5, 5, 5, 5], [5, 5, 5, 5, 5, 5, 5]];
+const plateau = [[3, 3, 3, 3, 3, 3, 3], [3, 3, 3, 3, 3, 3, 3]];
 const scores = [0, 0];
 let joueurActuel = 1;
 
 //Fonction pour l'afficher
 function afficher() {
     for (let ligne = 0; ligne < 2; ligne++) {
-        for (let col = 0; col < 7; col++) {
+        for (let col = 0; col < 3; col++) {
             let caseHTML = document.querySelector(`[data-ligne="${ligne}"][data-colonne="${col}"]`);
             caseHTML.textContent = plateau[ligne][col];
         }
@@ -51,9 +51,9 @@ function semer(ligne, col) {
         }
         else {
             col++;
-            if (col > 6) {
+            if (col > 2) {
                 ligne = 1;
-                col = 6;
+                col = 2;
             }
         }
         plateau[ligne][col] += 1;
@@ -74,13 +74,13 @@ function capturer(derniereLigne, derniereCol) {
 //Fonction pour vérifier la fin de la partie
 function verifierFin() {
     let adversaire = 1 - joueurActuel;
-    if(scores[joueurActuel]>=40){
+    if(scores[joueurActuel]>=21){
         alert("Joueur " + joueurActuel + " a gagné!");
         console.log("Joueur " + joueurActuel + " a gagné!");
         return true;
     }
     else if (plateau[adversaire].every(graine => graine == 0)) {
-        for (let c = 0; c < 7; c++) {
+        for (let c = 0; c < 3; c++) {
             scores[joueurActuel] += plateau[joueurActuel][c];
             plateau[joueurActuel][c] = 0;
         }

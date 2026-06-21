@@ -37,3 +37,5 @@ Jeu du Songho version 1. Cette version est la version la plus simple, deux joueu
 
 ![Mobile1](./jeu/images/mobile1.png)
 ![Mobile2](./jeu/images/mobile2.png)
+
+//
